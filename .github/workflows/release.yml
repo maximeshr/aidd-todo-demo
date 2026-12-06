@@ -15,7 +15,7 @@ permissions:
 jobs:
   release-pr:
     if: github.ref_name == 'canary'
-    uses: maximeshr/quality-gate/.github/workflows/reusable-release-pr.yml@v0.5.0
+    uses: maximeshr/quality-gate/.github/workflows/reusable-release-pr.yml@v0.8.1
     permissions:
       contents: read
       pull-requests: write
